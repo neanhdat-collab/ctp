@@ -1,0 +1,38 @@
+.game-log {
+  background: rgba(251, 243, 223, 0.95);
+  border-radius: 12px;
+  padding: 10px 14px;
+  max-height: 220px;
+  overflow-y: auto;
+  border: 2px solid var(--paper-edge);
+}
+
+.game-log-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--ink);
+  margin-bottom: 6px;
+  position: sticky;
+  top: 0;
+}
+
+.game-log ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.game-log li {
+  font-size: 12px;
+  color: #4a4030;
+  line-height: 1.4;
+}
+
+.log-latest {
+  font-weight: 600;
+  color: var(--ink);
+}

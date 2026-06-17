@@ -1,0 +1,72 @@
+.dice-pair {
+  display: flex;
+  gap: 14px;
+  perspective: 400px;
+}
+
+.die {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(145deg, #ffffff, #e9e4d4);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 2px rgba(0,0,0,0.06),
+    0 6px 10px rgba(0,0,0,0.35),
+    0 2px 0 rgba(255,255,255,0.6) inset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.die-rolling {
+  animation: dice-tumble 0.32s linear infinite;
+}
+
+.die-settled {
+  animation: dice-land 0.35s ease-out;
+}
+
+@keyframes dice-tumble {
+  0%   { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1); }
+  50%  { transform: rotateX(180deg) rotateY(90deg) rotateZ(45deg) scale(1.08); }
+  100% { transform: rotateX(360deg) rotateY(180deg) rotateZ(90deg) scale(1); }
+}
+
+@keyframes dice-land {
+  0%   { transform: rotateX(360deg) scale(1.15); }
+  60%  { transform: rotateX(-15deg) scale(0.95); }
+  100% { transform: rotateX(0deg) scale(1); }
+}
+
+.die-grid {
+  width: 76%;
+  height: 76%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.die-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.die-pip {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--lacquer-red, #c0392b);
+  box-shadow: inset 0 1px 1px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 560px) {
+  .die {
+    width: 42px;
+    height: 42px;
+  }
+  .die-pip {
+    width: 7px;
+    height: 7px;
+  }
+}

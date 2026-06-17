@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-deep: #0d3b2e;
+  --bg-felt: #145c45;
+  --paper: #fbf3df;
+  --paper-edge: #e8d9b5;
+  --ink: #1f2a24;
+  --gold: #e3b23c;
+  --gold-bright: #f5cc5e;
+  --lacquer-red: #c0392b;
+  --jade: #1f7a5c;
+  --shadow-deep: rgba(0, 0, 0, 0.45);
+
+  --font-display: 'Baloo 2', sans-serif;
+  --font-body: 'Be Vietnam Pro', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background: radial-gradient(circle at 50% 0%, #155c44 0%, #0a2e23 70%, #071f18 100%);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .display-font {
+  font-family: var(--font-display);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+button:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.15);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
